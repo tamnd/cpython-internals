@@ -19,7 +19,7 @@
 // own machine.
 {
   "name": "CPython 3.15.0rc1, debug build",
-  "image": "ghcr.io/tamnd/cpython-internals/cpython:debug@sha256:7baea8f3dd4de2e4c3b020543729b147e636494ae9758dabffb4675793e37170",
+  "image": "ghcr.io/tamnd/cpython-internals/cpython:debug@sha256:733bd1f9b6b98a141cd9aa9423ae23a7c863de18af6ffddbc28c7f6d0ad57cc2",
 
   // gdb needs to attach to a process, and Docker's default seccomp profile blocks the call it
   // uses to do that. Without these two lines the debugger starts and then cannot run anything,
