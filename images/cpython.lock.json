@@ -5,89 +5,89 @@
   "images": {
     "debug": {
       "amd64": {
-        "digest": "sha256:6ae95a549a95e610ad784052f35e44a50c164e7b9cdeb8279985a02698e513e5",
-        "built": "2026-08-31",
+        "digest": "sha256:165a1ad7df1507a976b966fdafa2783afda6da9c5ad79760d122a667fcef1ab7",
+        "built": "2026-12-07",
         "size": 0
       },
       "arm64": {
-        "digest": "sha256:7d138f4a881a22412e4c40e15234f8a6df34302ba581c1687701100cce332591",
-        "built": "2026-08-31",
+        "digest": "sha256:ef3a853890ea4cd9964352878857ad04e1c83eabd25b62798fb91f7088a43030",
+        "built": "2026-12-07",
         "size": 0
       }
     },
     "freethreaded": {
       "amd64": {
-        "digest": "sha256:aa0d69b1f72f88d311ff0e3cac90ab1c461e1bc6d6682a3c663b46a0e306a6e5",
-        "built": "2026-08-31",
+        "digest": "sha256:e1fd4cc0839eb078651c706123c65b2b114d2debd893df81722c952327291bf1",
+        "built": "2026-12-07",
         "size": 0
       },
       "arm64": {
-        "digest": "sha256:ad567a3c4b6e2bf6da384c70765befd30ea59cd06b65563b2750bc83ace3c554",
-        "built": "2026-08-31",
+        "digest": "sha256:0b678312dbeed92b9b47374c03ea397b61ae0a9d2dc7b6fa4e1ea98c0adc3357",
+        "built": "2026-12-07",
         "size": 0
       }
     },
     "jit": {
       "amd64": {
-        "digest": "sha256:5ef434298ec1e128e21bf8260e84d32e48ce5d4c6b1df8a254b544d082c8027e",
-        "built": "2026-08-31",
+        "digest": "sha256:5a852dfbc68c207b7d324d1323217b99b26d3c673cfb414d2b63585b39ecd823",
+        "built": "2026-12-07",
         "size": 0
       },
       "arm64": {
-        "digest": "sha256:1400137f3e46a86b2ac83fc0c500675e358caff67cfb2afae337678074c489ce",
-        "built": "2026-08-31",
+        "digest": "sha256:ebbbd00ab6947de784c3be36261f847260fde62f604d6d99e96d769d681ba44b",
+        "built": "2026-12-07",
         "size": 0
       }
     },
     "release": {
       "amd64": {
-        "digest": "sha256:77f2fb432f8da2151ab8466580846cfc85fffd0331c27290b45fe52c1244df35",
-        "built": "2026-08-31",
+        "digest": "sha256:96d6a3fa74e46eeb9442136ccd8f2a8796d594792b31675867f8739b07a99dd4",
+        "built": "2026-12-07",
         "size": 0
       },
       "arm64": {
-        "digest": "sha256:177697c75a931fd68deed4c29f5112675f78b117e7db57f608952ee92fc45e2c",
-        "built": "2026-08-31",
+        "digest": "sha256:dff654e5956b6fee924bef376f4f3c61e7859f87ba9029345d72487275e89838",
+        "built": "2026-12-07",
         "size": 0
       }
     },
     "tailcall": {
       "amd64": {
-        "digest": "sha256:d7e4abd234eb4331352e6b2c5380456cfa864fd4e42173a6bab8965a20bce808",
-        "built": "2026-08-31",
+        "digest": "sha256:166f0626feac9d103dbf51cdbaed5964bce09e38057aac4ccca1d5554b163f9b",
+        "built": "2026-12-07",
         "size": 0
       },
       "arm64": {
-        "digest": "sha256:06d84df644d64b9e6d9c721245b8fccbbd466671651833ffbb34aa44f997418f",
-        "built": "2026-08-31",
+        "digest": "sha256:91e4e3eb7d1b870b1662a08946e1b335574902c4a22d2fc81ac31e99ad8f54dd",
+        "built": "2026-12-07",
         "size": 0
       }
     }
   },
   "indexes": {
     "debug": {
-      "digest": "sha256:7baea8f3dd4de2e4c3b020543729b147e636494ae9758dabffb4675793e37170",
-      "built": "2026-08-31",
+      "digest": "sha256:733bd1f9b6b98a141cd9aa9423ae23a7c863de18af6ffddbc28c7f6d0ad57cc2",
+      "built": "2026-12-07",
       "size": 0
     },
     "freethreaded": {
-      "digest": "sha256:db72284e3a49f43c38b96bec2baed1380b8348e27ea6f54f6e8d0810b59c3144",
-      "built": "2026-08-31",
+      "digest": "sha256:7ad30f0a1ad9e6c96969ddda674ab5a0f39702c5040321541bc8cce8cd8e2cf9",
+      "built": "2026-12-07",
       "size": 0
     },
     "jit": {
-      "digest": "sha256:5f5383fc23837e7b3ea7792bd94cc8fa5c4cc436d8f7fc8ff5f854eab4eb7ccb",
-      "built": "2026-08-31",
+      "digest": "sha256:8f7c00bc649032f2f13f74cf46a057202e9483ba9f9be08a78eb3d61d3deda56",
+      "built": "2026-12-07",
       "size": 0
     },
     "release": {
-      "digest": "sha256:fb55d6afcf053c974de6447fafbd2be6af20cdb9f596e25a0445607b8af981e3",
-      "built": "2026-08-31",
+      "digest": "sha256:d0213477a883d6122dbd145f39c214e630433a23a09a8ce62c31c6a08c522c5c",
+      "built": "2026-12-07",
       "size": 0
     },
     "tailcall": {
-      "digest": "sha256:e598c8e7336a48053f4b744fd28cd1e01b2d5bf4281629380afd9d06b7d7428a",
-      "built": "2026-08-31",
+      "digest": "sha256:c0287ee407bee66498cfa08e036524278f6099eec122ee9b0111dbe304c4def0",
+      "built": "2026-12-07",
       "size": 0
     }
   }
